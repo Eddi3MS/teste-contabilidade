@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-inter: 'Inter', 'sans-serif';
+  --font-poppins: 'Poppins', 'sans-serif';
+
+  --card-white: #ffffff;
+  --card-gray-light: #e0e1e2;
+  --card-gray: #c6c8cb;
+  --card-green-light: #d4ffd1;
+  --card-green: #83e87c;
+
+  --bg-btn: #2b7adf;
+  --bg-btn-hover: #2e9aff;
+}
+
+body {
+  background-color: #f6f6f6;
+}
+
+p,
+a {
+  font-family: var(--font-inter);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-poppins);
+}
+
+/* texts */
+
+.text-base,
+.text-lg {
+  line-height: 1.5rem;
+  font-weight: 500;
+}
+.text-base {
+  font-size: 1rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+.heading,
+.heading-bold {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-align: center;
+}
+
+.heading {
+  font-weight: 500;
+}
+
+.heading-bold {
+  font-weight: 700;
+}
+
+.hidden-mob {
+  display: inline-block;
+}
+
+.hidden-desktop {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .heading,
+  .heading-bold {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .hidden-desktop {
+    display: inline-block;
+  }
+
+  .hidden-mob {
+    display: none;
+  }
+}

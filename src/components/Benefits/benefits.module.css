@@ -1,0 +1,78 @@
+.benefits {
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem;
+}
+
+.content {
+  max-width: 61rem;
+  margin: 0 auto;
+  position: relative;
+}
+
+.imgWrapper {
+  margin-top: 4rem;
+  width: 48.77%;
+  border-radius: 50px;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+.imgWrapper img {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+
+.benefitsWrapper {
+  position: absolute;
+  inset: 0 0 auto auto;
+  width: 69.26%;
+  height: 100%;
+  display: grid;
+  grid-auto-rows: 1fr;
+  z-index: 1;
+}
+
+.btnWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.btnWrapper a {
+  padding: 1.125rem 3rem;
+  border-radius: 3.625rem;
+  background-color: var(--bg-btn);
+  color: white;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btnWrapper a:hover {
+  background-color: var(--bg-btn-hover);
+}
+
+@media (max-width: 768px) {
+  .imgWrapper {
+    width: 100%;
+    border-radius: 30px;
+    margin-top: 3.125rem;
+  }
+
+  .benefitsWrapper {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .btnWrapper {
+    margin-top: 2rem;
+  }
+
+  .btnWrapper a {
+    flex: 1;
+  }
+}
