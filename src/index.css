@@ -1,3 +1,6 @@
+@import 'swiper/css/pagination';
+@import 'swiper/css';
+
 * {
   margin: 0;
   box-sizing: border-box;
@@ -7,18 +10,27 @@
   --font-inter: 'Inter', 'sans-serif';
   --font-poppins: 'Poppins', 'sans-serif';
 
-  --card-white: #ffffff;
-  --card-gray-light: #e0e1e2;
-  --card-gray: #c6c8cb;
-  --card-green-light: #d4ffd1;
-  --card-green: #83e87c;
+  --black: #1e2124;
+  --white: #ffffff;
+  --gray-light: #e0e1e2;
+  --gray: #c6c8cb;
+  --green-light: #d4ffd1;
+  --green: #83e87c;
+  --green-dark: #2bbe41;
 
-  --bg-btn: #2b7adf;
-  --bg-btn-hover: #2e9aff;
+  --blue: #2b7adf;
+  --blue-light: #2e9aff;
 }
 
 body {
   background-color: #f6f6f6;
+}
+
+button {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
 }
 
 p,

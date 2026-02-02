@@ -8,7 +8,7 @@ export const benefits = [
       </p>
     ),
     icon: '/benefits/cash-off.png',
-    bg: 'var(--card-white)',
+    bg: 'var(--white)',
   },
   {
     text: (
@@ -19,7 +19,7 @@ export const benefits = [
       </p>
     ),
     icon: '/benefits/certificate.png',
-    bg: 'var(--card-gray-light)',
+    bg: 'var(--gray-light)',
   },
   {
     text: (
@@ -30,7 +30,7 @@ export const benefits = [
       </p>
     ),
     icon: '/benefits/note.png',
-    bg: 'var(--card-gray)',
+    bg: 'var(--gray)',
   },
   {
     text: (
@@ -42,7 +42,7 @@ export const benefits = [
       </p>
     ),
     icon: '/benefits/laptop.png',
-    bg: 'var(--card-green-light)',
+    bg: 'var(--green-light)',
   },
   {
     text: (
@@ -53,7 +53,7 @@ export const benefits = [
       </p>
     ),
     icon: '/benefits/support.png',
-    bg: 'var(--card-green)',
+    bg: 'var(--green)',
   },
 ]
 
