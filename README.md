@@ -3,18 +3,12 @@
 Para rodar a aplicação basta executar os seguintes comandos (na raiz do projeto):
 
 1. ```cmd
-
+   npm install
    ```
 
-npm install
-
-````
-
 2. ```cmd
-
-npm run dev
-
-````
+   npm run dev
+   ```
 
 Projeto criado com:
 
